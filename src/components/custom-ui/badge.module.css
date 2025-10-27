@@ -1,0 +1,21 @@
+.badge {
+  padding: 6px 6px;
+  background-color: #212529;
+  color: white;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  line-height: 0.8rem;
+  font-weight: bold;
+}
+.badge.blue {
+  background-color: #007bff;
+}
+.badge.green {
+  background-color: #28a745;
+}
+.badge.red {
+  background-color: #dc3545;
+}
+.badge.black {
+  background-color: #212529;
+}

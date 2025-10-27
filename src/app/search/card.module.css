@@ -1,0 +1,79 @@
+.card {
+  display: flex;
+  gap: 10px;
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+}
+.card_header {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.card_body {
+  width: 100%;
+}
+
+.plate_number {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: auto 0;
+}
+
+.badge_container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.chevron_btn {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+.chevron_btn:hover {
+  transform: scale(1.1);
+}
+.chevron_btn.rotated {
+  transform: rotate(180deg);
+}
+
+.ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+.ul.expanded {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.li {
+  display: flex;
+}
+.li > p {
+  padding: 5px;
+}
+.attribute {
+  border-radius: 10px 0 0 10px;
+  background-color: #ced4da;
+  width: 100px;
+}
+.value {
+  width: 100%;
+  background-color: #e9ecef;
+  border-radius: 0 10px 10px 0;
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: normal;
+}
